@@ -16,14 +16,18 @@
 | **Tools & Platforms** | ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github) ![Firebase](https://img.shields.io/badge/-Firebase-333333?style=flat&logo=firebase) ![JWT](https://img.shields.io/badge/-JWT-333333?style=flat&logo=json-web-tokens) ![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman) ![VS Code](https://img.shields.io/badge/-VS%20Code-333333?style=flat&logo=visual-studio-code) ! |
 
 
-
-
+### GitHub Statistics:
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sihab-uddin-1212&show_icons=true&locale=en&layout=compact" alt="sihab-uddin-1212" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sihab-uddin-1212&show_icons=true&locale=en" alt="sihab-uddin-1212" /></p>
 
+### Repository Stats & Streak:
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sihab-uddin-1212&" alt="sihab-uddin-1212" /></p>
 
+
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sihab-uddin-1212&label=Profile%20views&color=0e75b6&style=flat" alt="sihab-uddin-1212" /> </p>
+
 
 
 
